@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="#项目方向"><strong>项目</strong></a> · <a href="#新人入门"><strong>入门</strong></a> · <a href="#竞赛成绩"><strong>成绩</strong></a> · <a href="#开放协作"><strong>协作</strong></a>
+  <a href="#user-content-项目方向"><strong>项目</strong></a> · <a href="#user-content-新人入门"><strong>入门</strong></a> · <a href="#user-content-竞赛成绩"><strong>成绩</strong></a> · <a href="#user-content-开放协作"><strong>协作</strong></a>
 </p>
 
 **哈尔滨工业大学航模协会（HITMA）** 成立于 1990 年，是哈工大航天学院指导的学生科技团队。
