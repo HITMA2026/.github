@@ -1,84 +1,69 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/hitma-banner.svg" width="100%" alt="哈尔滨工业大学航模协会 HITMA，成立于1990年，开展飞行器设计、自主控制与工程实践" />
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/hitma-flight-small.jpg">
+    <img src="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/hitma-flight.jpg" width="100%" alt="哈尔滨工业大学航模协会 HITMA，成立于 1990 年。队员在外场将固定翼航模掷向天空。">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="#协会简介">协会简介</a> ·
-  <a href="#项目方向">项目方向</a> ·
-  <a href="#培养与实践">培养与实践</a> ·
-  <a href="#竞赛成绩">竞赛成绩</a> ·
-  <a href="#开放协作">开放协作</a>
+  <a href="#项目方向"><strong>项目</strong></a> · <a href="#新人入门"><strong>入门</strong></a> · <a href="#竞赛成绩"><strong>成绩</strong></a> · <a href="#开放协作"><strong>协作</strong></a>
 </p>
 
-## 协会简介
+**哈尔滨工业大学航模协会（HITMA）** 成立于 1990 年，是哈工大航天学院指导的学生科技团队。
 
-**哈尔滨工业大学航模协会（HITMA）成立于1990年，是在哈尔滨工业大学航天学院指导下开展活动的学生科技团队。**
-
-我们围绕固定翼、多旋翼和模型火箭，开展飞行器设计、制作、控制与试验。成员在气动分析、结构设计、飞行控制、嵌入式开发和机器视觉等方向协作，通过科创竞赛、科研合作与科普活动，把课堂知识用到实际项目中。
-
-这里汇集协会的项目代码、技术文档和学习资料，欢迎交流学习、共同维护。
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/fixed-wing.jpg" width="400" alt="协会固定翼飞机与遥控设备" /><br />
-      <sub>固定翼飞机设计与制作</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/autonomous-flight.jpg" width="400" alt="四旋翼无人机在障碍物之间开展自主飞行试验" /><br />
-      <sub>四旋翼无人机自主飞行试验</sub>
-    </td>
-  </tr>
-</table>
+我们在工作间拼装机翼、焊接电路板，到外场试飞。回来后，大家对照飞行日志和现场视频，商量下一架飞机怎么改。
 
 ## 项目方向
 
-协会的竞赛与研究覆盖飞行器总体设计、结构制造、电控开发及自主飞行等环节。
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/airframes-small.jpg">
+    <img src="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/airframes.jpg" width="100%" alt="协会实拍，从左到右为固定翼飞机、四旋翼穿越障碍区和模型火箭升空。">
+  </picture>
+</p>
 
-| 项目方向 | 主要内容 |
-| --- | --- |
-| **超轻质量大负载固定翼** | 轻量化设计、载荷能力优化与载荷投放。 |
-| **限时载运飞行** | 围绕载运任务，优化总体布局、结构、动力匹配与飞行效率。 |
-| **滑翔机控制飞行** | 滑翔机设计、操纵控制与任务飞行。 |
-| **固定翼无人机侦察与打击** | 目标识别、任务规划与全流程自主飞行。 |
-| **智能四旋翼无人机** | 自主识别、避障、轨迹规划与跟踪、多机协同。 |
-| **多级模型火箭** | 箭体与电控设计、高度控制、载荷回收。 |
-| **太阳能无人机** | 太阳能供能、能源管理与长航时飞行。 |
-| **机翼静载挑战** | 结构设计、力学仿真、轻量化制造与静力加载试验。 |
+- **运载机**　改进机翼和货舱，争取在限时载运中多运几颗泡沫球，在空投中投得更准。
+- **固定翼侦察**　规划航线，用机载相机识别地面标志，确定目标位置。
+- **多旋翼**　在模拟救援中自主投送饮用水、辨认地面标识，再返回起降点。
+- **模型火箭**　让小型滑翔机在预定高度与箭体分离，滑翔着陆，箭体则靠降落伞回收。
+- **滑翔机**　设计电动和无动力滑翔机，比较翼型和配平对留空时间的影响。
+- **机翼静载**　给机翼逐级加载，对照实测变形和仿真结果，找出可以减重的部位。
+- **太阳能无人机**　在机翼上铺设太阳能电池，平衡发电量和飞行耗电量。
 
-## 培养与实践
+## 新人入门
 
-协会采用 **“1+2+N”科创人才培养模式**，将基础学习、动手实践与项目协作结合起来。
+<img src="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/training.svg" width="100%" alt="1 + 2 + N 培养模式，一系列基础课程、电子和制造两类工艺实践、多个项目团队。">
 
-| 1 系列理论培训 | 2 板块实践提升 | N 团队个性发展 |
-| --- | --- | --- |
-| 通识安全、气动总体、结构设计、飞控、编程与嵌入式等。 | 电子工艺实践与制造工艺实践，在焊接、装配和制作中积累经验。 | 根据兴趣参与竞赛与创新项目，在团队协作中持续深入。 |
+在 **1 + 2 + N** 培养模式下，新人先学飞行安全和基础理论，再动手焊接电路、制作手抛机，随后按兴趣加入项目组。专项训练涵盖气动、结构、控制、硬件、嵌入式和机器视觉。
 
-**科研与创新**：结合校内实验室合作，开展无人机智能控制、复合材料结构与智能传感等研究，鼓励成员探索创新作品与成果转化。
+可以从成员公开分享的三份资料读起。
 
-**科普与交流**：参与航天日活动、航模飞行表演、模型制作体验、高校科学营与社区科普，向更多人介绍航空航天知识。
+- [从零开始的 CUADC 教程](https://github.com/Accelerate11/2026CUADC/tree/main/Re0_从零开始的CUADC生活)　学习 ROS、飞控调试、日志分析和机器视觉。
+- [ESP32 嵌入式课程](https://github.com/DQSy20220513/embedded-training/blob/main/docs/curriculum.md)　从点亮一盏灯开始，逐步实现传感器读取和上电自检。
+- [模型火箭备赛笔记](https://github.com/DQSy20220513/HITMA-CUADC-Rocket)　了解赛项规则、评分方法和外场检查流程。
 
 ## 竞赛成绩
 
-中国大学生飞行器设计创新大赛（CUADC）：
+[中国大学生飞行器设计创新大赛（CUADC）](https://cuadc.cn/) · [2026 年竞赛规则（PDF）](https://github.com/HITMA2026/.github/blob/main/docs/2026CUADC竞赛规则.pdf)
 
-| 年份 | 一等奖 | 二等奖 | 三等奖 | 合计 |
-| --- | ---: | ---: | ---: | ---: |
-| **2026** | **6** | **2** | **7** | **15** |
-| 2025 | 1 | 1 | 8 | 10 |
+<img src="https://raw.githubusercontent.com/HITMA2026/.github/main/profile/assets/cuadc-results.svg" width="100%" alt="CUADC 获奖统计。2026 年一等奖证书 6 份、二等奖证书 2 份、三等奖证书 7 份，合计 15 份，含团体奖。2025 年一等奖 1 项、二等奖 1 项、三等奖 8 项，合计 10 项。">
 
-<sub>按赛事年份统计；2026年数据包含团体奖。</sub>
+2026 年，两个机组在**多旋翼无人机任务飞行**项目中均获一等奖。[查看备赛日志 →](https://github.com/Accelerate11/2026CUADC)
+
+<sub>2026 年按获奖证书份数统计，15 份中含 4 份团体奖证书。2025 年沿用协会历年统计。</sub>
 
 ## 开放协作
 
-我们通过 GitHub 沉淀项目成果、记录技术问题和维护版本，让后续成员能够理解、复现并继续改进已有工作。
+在[协会仓库](https://github.com/orgs/HITMA2026/repositories)中维护项目时，请把设计取舍和试验结果一起留下，让接手的同学知道哪些方案试过、哪些问题还没解决。
 
-| 入口 | 用途 |
-| --- | --- |
-| [协会项目仓库](https://github.com/orgs/HITMA2026/repositories) | 浏览已公开的项目与资料。 |
-| [仓库建设与协作规范](https://github.com/HITMA2026/.github/blob/main/docs/repository-standard.md) | 了解项目组织、使用说明、版本与验证记录的要求。 |
-| [README 范本](https://github.com/HITMA2026/.github/blob/main/templates/README-template.md) | 新建或整理项目首页。 |
-| [贡献与协作说明](https://github.com/HITMA2026/.github/blob/main/CONTRIBUTING.md) | 参与代码、硬件与文档维护。 |
-| [验证记录范本](https://github.com/HITMA2026/.github/blob/main/templates/validation-record-template.md) | 记录仿真、台架或实机验证结果。 |
+- **整理项目**　[仓库规范](https://github.com/HITMA2026/.github/blob/main/docs/repository-standard.md) · [README 范本](https://github.com/HITMA2026/.github/blob/main/templates/README-template.md)
+- **记录试验**　[验证记录范本](https://github.com/HITMA2026/.github/blob/main/templates/validation-record-template.md)
+- **参与维护**　[贡献指南](https://github.com/HITMA2026/.github/blob/main/CONTRIBUTING.md) · [主页反馈](https://github.com/HITMA2026/.github/issues)
 
-欢迎对航模、无人机和工程实践感兴趣的同学与我们交流。项目问题请优先在对应仓库提出，主页与公共资料的建议可通过 [Issues](https://github.com/HITMA2026/.github/issues) 反馈。
+---
+
+除了备赛，我们也与校内实验室合作研究无人机控制和复合材料结构，把模型制作和火箭发射演示带进校园。
+
+<p align="center">
+  <a href="https://news.hit.edu.cn/2018/0113/c420a198264/page.htm">校报里的航协</a>　·　<a href="https://hqjt.hit.edu.cn/2024/0322/c7765a340594/page.htm">模型火箭进校园</a>
+</p>
